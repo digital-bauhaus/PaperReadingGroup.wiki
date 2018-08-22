@@ -9,7 +9,7 @@
 Find below a list of articles that might be interesting talking about. Feel free to add suggestions or missing links to PDFs.
 
 ### Research Methods & Co. ###
-* Views on Internal and External Validity in Empirical Software Engineering (Siegmund, Siegmund, Apel), ICSE'15. [Paper](https://dl.acm.org/citation.cfm?id=2818759)
+* Siegmund et al.: Views on Internal and External Validity in Empirical Software Engineering, ICSE'15. [[Paper]](https://dl.acm.org/citation.cfm?id=2818759)
 
 ### Software Engineering ###
 ### Software Product Lines ###
