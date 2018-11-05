@@ -11,7 +11,7 @@ Jede Woche wird ein anderes Paper gelesen, vorgestellt und sich darüber ausgeta
 | 11/09/18 | Max | [Xue Han and Tingting Yu. An Empirical Study on Performance Bugs for Highly Configurable Software Systems. Proc. of ESEM: Article 23 (2016).](https://dl.acm.org/citation.cfm?id=2962602) |
 | 11/16/18 | Nicolai | [Klaas-Jan Stol, Paul Ralph and Brian Fitzgerald. Grounded Theory in Software Engineering Research: A Critical Review and Guidelines. Proc. of ICSE: 120-131 (2016).](https://dl.acm.org/citation.cfm?id=2884833) |
 | 11/23/18 | Andre | [Weimer et al.: Automatically finding patches using genetic programming](https://www.cs.cmu.edu/~clegoues/docs/legoues-icse09.pdf) |
-| 11/30/18 | - | - |
+| 11/30/18 | Stefan | [Steinmann: The Paradoxical Success of Aspect-Oriented Programming](https://dl.acm.org/citation.cfm?id=1167514) |
 
 ## Vorschläge ##
 Find below a list of articles that might be interesting talking about. Feel free to add suggestions or missing links to PDFs.
@@ -29,7 +29,6 @@ Find below a list of articles that might be interesting talking about. Feel free
 
 * Prehofer: Feature-Oriented Programming: A Fresh Look at Objects [[Paper]](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.50.971)
 * Voelter: Embedded Software Development with Projectional Language Workbechnes [[Paper]](https://www.voelter.de/data/pub/Voelter-Models2010-EmbeddedSystemsDevelopmentWithProjectionalLanguageWorkbenches.pdf)
-* Steinmann: The Paradoxical Success of Aspect-Oriented Programming [[Paper]](https://dl.acm.org/citation.cfm?id=1167514)
 * Hanenberg: An Experiment about Static and Dynamic Type Systems: Doubts about the Positive Impact of Static Type Systems on Development Time [[Paper]](https://dl.acm.org/citation.cfm?id=1869462)
 * Harman: The Current State and Future of Search Based Software Engineering [[Paper]](https://dl.acm.org/citation.cfm?id=1254729)
 * Zeller et al.: Failure is a Four-Letter Word: a Parody in Empirical Research [[Paper]](https://dl.acm.org/citation.cfm?id=2020395)
