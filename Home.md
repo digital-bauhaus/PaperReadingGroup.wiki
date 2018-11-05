@@ -12,6 +12,9 @@ Jede Woche wird ein anderes Paper gelesen, vorgestellt und sich darüber ausgeta
 | 11/16/18 | Nicolai | [Klaas-Jan Stol, Paul Ralph and Brian Fitzgerald. Grounded Theory in Software Engineering Research: A Critical Review and Guidelines. Proc. of ICSE: 120-131 (2016).](https://dl.acm.org/citation.cfm?id=2884833) |
 | 11/23/18 | Andre | [Weimer et al.: Automatically finding patches using genetic programming](https://www.cs.cmu.edu/~clegoues/docs/legoues-icse09.pdf) |
 | 11/30/18 | Stefan | [Steinmann: The Paradoxical Success of Aspect-Oriented Programming](https://dl.acm.org/citation.cfm?id=1167514) |
+| 12/07/18 | - | - |
+| 12/14/18 | - | - |
+| 12/21/18 | - | - |
 
 ## Vorschläge ##
 Find below a list of articles that might be interesting talking about. Feel free to add suggestions or missing links to PDFs.
