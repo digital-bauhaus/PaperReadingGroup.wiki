@@ -5,9 +5,9 @@
 | ------------- | ------------- | ------------------------------ |
 | 10/26/18 | Stefan | [Larsson et al.: Outliers and Replication in Software Engineering](http://www.torkar.se/pdfs/apsec2014.pdf) |
 | 11/02/18 | Johannes | [Siegmund et al.: Views on Internal and External Validity in Empirical Software Engineering, ICSE'15.](https://dl.acm.org/citation.cfm?id=2818759) |
-| 11/09/18 | Max | - |
-| 11/16/18 | - | - |
-| 11/23/18 | - | - |
+| 11/09/18 | Max | [Xue Han and Tingting Yu. An Empirical Study on Performance Bugs for Highly Configurable Software Systems. Proc. of ESEM: Article 23 (2016).](https://dl.acm.org/citation.cfm?id=2962602) |
+| 11/16/18 | Nicolai | [Klaas-Jan Stol, Paul Ralph and Brian Fitzgerald. Grounded Theory in Software Engineering Research: A Critical Review and Guidelines. Proc. of ICSE: 120-131 (2016).](https://dl.acm.org/citation.cfm?id=2884833) |
+| 11/23/18 | Andre | [Weimer et al.: Automatically finding patches using genetic programming](https://www.cs.cmu.edu/~clegoues/docs/legoues-icse09.pdf) |
 
 ## Paper Suggestions ##
 Find below a list of articles that might be interesting talking about. Feel free to add suggestions or missing links to PDFs.
@@ -20,8 +20,6 @@ Find below a list of articles that might be interesting talking about. Feel free
 ### Evolution ###
 ### Energy ###
 ### Miscellaneous (not ordered yet) ###
-* Klaas-Jan Stol, Paul Ralph and Brian Fitzgerald. Grounded Theory in Software Engineering Research: A Critical Review and Guidelines. Proc. of ICSE: 120-131 (2016). [[Paper]](https://dl.acm.org/citation.cfm?id=2884833)
-* Xue Han and Tingting Yu. An Empirical Study on Performance Bugs for Highly Configurable Software Systems. Proc. of ESEM: Article 23 (2016). [[Paper]](https://dl.acm.org/citation.cfm?id=2962602)
 * Shu Wang, Chi Li, Henry Hoffmann, Shan Lu, William Sentosa, and Achmad Imam Kistijantoro. Understanding and Auto-Adjusting Performance-Sensitive Configurations. Proc. of ASPLOS: 154-168 (2018). [[Paper]](https://dl.acm.org/citation.cfm?id=3173206)
 * Guoliang Jin, Linhai Song, Xiaoming Shi, Joel Scherpelz, and Shan Lu. Understanding and Detecting Real-world Performance Bugs. Proc. of PLDI: 77-88 (2012). [[Paper]](https://dl.acm.org/citation.cfm?id=2254075)
 
@@ -35,4 +33,3 @@ Find below a list of articles that might be interesting talking about. Feel free
 * Röhm et al.: How do Professional Developers Comprehend Software? [[Paper]](https://dl.acm.org/citation.cfm?id=2337254)
 * Synthesizing, Correcting and Improving Code, Using Model Checking-Based Genetic Programming [[Paper]](https://dl.acm.org/citation.cfm?id=3124470)
 * Domingos: A few useful things to know about machine learning [[Paper]](https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf)
-* Weimer et al.: Automatically finding patches using genetic programming [[Paper]](https://www.cs.cmu.edu/~clegoues/docs/legoues-icse09.pdf)
