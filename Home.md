@@ -3,15 +3,14 @@
 ## Agenda ##
 | Date | Moderator | Paper |
 | ------------- | ------------- | ------------------------------ |
-| TBA | Stefan | [Larsson et al.: Outliers and Replication in Software Engineering](http://www.torkar.se/pdfs/apsec2014.pdf) |
-| TBA | Johannes | [Siegmund et al.: Views on Internal and External Validity in Empirical Software Engineering, ICSE'15.](https://dl.acm.org/citation.cfm?id=2818759) |
+| 10/26/18 | Stefan | [Larsson et al.: Outliers and Replication in Software Engineering](http://www.torkar.se/pdfs/apsec2014.pdf) |
+| 11/02/18 | Johannes | [Siegmund et al.: Views on Internal and External Validity in Empirical Software Engineering, ICSE'15.](https://dl.acm.org/citation.cfm?id=2818759) |
+| 11/09/18 | Max | - |
 
 ## Paper Suggestions ##
 Find below a list of articles that might be interesting talking about. Feel free to add suggestions or missing links to PDFs.
 
 ### Research Methods & Co. ###
-* 
-
 ### Software Engineering ###
 ### Software Product Lines ###
 ### Performance ###
