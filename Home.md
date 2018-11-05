@@ -1,5 +1,7 @@
 # Paper Reading Group Wiki #
 
+Jede Woche wird ein anderes Paper gelesen, vorgestellt und sich darüber ausgetasucht. Das Hauptziel ist es, Routine beim Lesen von Papern zu gewinnen und diese kritisch zu hinterfragen, auch wenn es nicht direkt das eigene Forschungsthema ist. Jede Woche ist jemand anderes mit der Vorbereitung und Moderation dran, sodass wir auch Übung im Leiten von Gruppenrunden sammeln. Die ganze Runde ist auf eine Stunde angesetzt und bis auf den Moderator sollten die Teilnehmer sich nicht länger als ca. eine Stunde mit dem Paper befassen. Es geht nicht darum, alles in möglichst kurzer Zeit bis ins Detail zu verstehen, sondern zu lernen, den eigenen Blick für gute und schlechte Beiträge zu schärfen. 
+
 ## Agenda ##
 | Date | Moderator | Paper |
 | ------------- | ------------- | ------------------------------ |
@@ -9,7 +11,7 @@
 | 11/16/18 | Nicolai | [Klaas-Jan Stol, Paul Ralph and Brian Fitzgerald. Grounded Theory in Software Engineering Research: A Critical Review and Guidelines. Proc. of ICSE: 120-131 (2016).](https://dl.acm.org/citation.cfm?id=2884833) |
 | 11/23/18 | Andre | [Weimer et al.: Automatically finding patches using genetic programming](https://www.cs.cmu.edu/~clegoues/docs/legoues-icse09.pdf) |
 
-## Paper Suggestions ##
+## Vorschläge ##
 Find below a list of articles that might be interesting talking about. Feel free to add suggestions or missing links to PDFs.
 
 ### Research Methods & Co. ###
