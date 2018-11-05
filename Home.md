@@ -3,13 +3,14 @@
 ## Agenda ##
 | Date | Moderator | Paper |
 | ------------- | ------------- | ------------------------------ |
-| TBA | N.N. | [ Author et al.: Application of Foo on Bar ](https:///www.gidf.de) |
+| TBA | Stefan | [[ Larsson et al.: Outliers and Replication in Software Engineering]](http://www.torkar.se/pdfs/apsec2014.pdf) |
+| TBA | Johannes | [[Siegmund et al.: Views on Internal and External Validity in Empirical Software Engineering, ICSE'15.]](https://dl.acm.org/citation.cfm?id=2818759) |
 
 ## Paper Suggestions ##
 Find below a list of articles that might be interesting talking about. Feel free to add suggestions or missing links to PDFs.
 
 ### Research Methods & Co. ###
-* Siegmund et al.: Views on Internal and External Validity in Empirical Software Engineering, ICSE'15. [[Paper]](https://dl.acm.org/citation.cfm?id=2818759)
+* 
 
 ### Software Engineering ###
 ### Software Product Lines ###
@@ -33,5 +34,4 @@ Find below a list of articles that might be interesting talking about. Feel free
 * Röhm et al.: How do Professional Developers Comprehend Software? [[Paper]](https://dl.acm.org/citation.cfm?id=2337254)
 * Synthesizing, Correcting and Improving Code, Using Model Checking-Based Genetic Programming [[Paper]](https://dl.acm.org/citation.cfm?id=3124470)
 * Domingos: A few useful things to know about machine learning [[Paper]](https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf)
-* Larsson et al.: Outliers and Replication in Software Engineering [[Paper]](http://www.torkar.se/pdfs/apsec2014.pdf)
 * Weimer et al.: Automatically finding patches using genetic programming [[Paper]](https://www.cs.cmu.edu/~clegoues/docs/legoues-icse09.pdf)
