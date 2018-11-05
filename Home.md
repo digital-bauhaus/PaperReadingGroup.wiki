@@ -1,5 +1,5 @@
 # Paper Reading Group Wiki #
-
+* **Was?** 
 Jede Woche wird ein anderes Paper gelesen, vorgestellt und sich darüber ausgetasucht. Das Hauptziel ist es, Routine beim Lesen von Papern zu gewinnen und diese kritisch zu hinterfragen, auch wenn es nicht direkt das eigene Forschungsthema ist. Jede Woche ist jemand anderes mit der Vorbereitung und Moderation dran, sodass wir auch Übung im Leiten von Gruppenrunden sammeln. Die ganze Runde ist auf eine Stunde angesetzt und bis auf den Moderator sollten die Teilnehmer sich nicht länger als ca. eine Stunde mit dem Paper befassen. Es geht nicht darum, alles in möglichst kurzer Zeit bis ins Detail zu verstehen, sondern zu lernen, den eigenen Blick für gute und schlechte Beiträge zu schärfen. 
 
 ## Agenda ##
