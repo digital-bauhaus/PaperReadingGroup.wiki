@@ -12,8 +12,8 @@ Jede Woche wird ein anderes Paper gelesen, vorgestellt und sich darüber ausgeta
 | 11/23/18 | Nicolai | [Klaas-Jan Stol, Paul Ralph and Brian Fitzgerald. Grounded Theory in Software Engineering Research: A Critical Review and Guidelines. Proc. of ICSE: 120-131 (2016).](https://dl.acm.org/citation.cfm?id=2884833) |
 | 811/30/18 | Andre | [Weimer et al.: Automatically finding patches using genetic programming](https://www.cs.cmu.edu/~clegoues/docs/legoues-icse09.pdf) |
 | 12/07/18 | Stefan | [Steinmann: The Paradoxical Success of Aspect-Oriented Programming](https://dl.acm.org/citation.cfm?id=1167514) |
-| 12/07/18 | - | - |
-| 12/14/18 | - | - |
+| 12/14/18 | Johannes | [Mark Harman. 2007. The Current State and Future of Search Based Software Engineering. In 2007 Future of Software Engineering (FOSE '07). IEEE Computer Society, Washington, DC, USA, 342-357.](https://dl.acm.org/citation.cfm?id=1254729) |
+| 12/../18 | - | - |
 | 12/21/18 | - | - |
 
 ## Vorschläge ##
