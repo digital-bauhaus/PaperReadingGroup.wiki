@@ -23,7 +23,6 @@ Find below a list of articles that might be interesting talking about. Feel free
 
 * Shu Wang, Chi Li, Henry Hoffmann, Shan Lu, William Sentosa, and Achmad Imam Kistijantoro. Understanding and Auto-Adjusting Performance-Sensitive Configurations. Proc. of ASPLOS: 154-168 (2018). [[Paper]](https://dl.acm.org/citation.cfm?id=3173206)
 * Guoliang Jin, Linhai Song, Xiaoming Shi, Joel Scherpelz, and Shan Lu. Understanding and Detecting Real-world Performance Bugs. Proc. of PLDI: 77-88 (2012). [[Paper]](https://dl.acm.org/citation.cfm?id=2254075)
-* Boehm, Barry; A View of 20th and 21st Century Software Engineering. In Proceeding of the 28th International Conference on Software Engineering  - ICSE ’06 P. 12. Shanghai, China: ACM Press. http://portal.acm.org/citation.cfm?doid=1134285.1134288, accessed December 14, 2018. [[Paper]](https://www.ida.liu.se/~729A40/exam/Barry%20Boehm%20A%20View%20of%2020th%20and%2021st%20Century%20Software%20Engineering.pdf)
 * Prehofer: Feature-Oriented Programming: A Fresh Look at Objects [[Paper]](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.50.971)
 * Voelter: Embedded Software Development with Projectional Language Workbechnes [[Paper]](https://www.voelter.de/data/pub/Voelter-Models2010-EmbeddedSystemsDevelopmentWithProjectionalLanguageWorkbenches.pdf)
 * Hanenberg: An Experiment about Static and Dynamic Type Systems: Doubts about the Positive Impact of Static Type Systems on Development Time [[Paper]](https://dl.acm.org/citation.cfm?id=1869462)
