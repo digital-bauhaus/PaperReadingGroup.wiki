@@ -3,20 +3,21 @@
 Jede Woche wird ein anderes Paper gelesen, vorgestellt und sich darüber ausgetasucht. Das Hauptziel ist es, Routine beim Lesen von Papern zu gewinnen und diese kritisch zu hinterfragen, auch wenn es nicht direkt das eigene Forschungsthema ist. Jede Woche ist jemand anderes mit der Vorbereitung und Moderation dran, sodass wir auch Übung im Leiten von Gruppenrunden sammeln. 
 * **Wie und Warum?** Die ganze Runde ist auf eine Stunde angesetzt und bis auf den Moderator sollten die Teilnehmer sich nicht länger als ca. eine Stunde mit dem Paper befassen. Es geht nicht darum, alles in möglichst kurzer Zeit bis ins Detail zu verstehen, sondern zu lernen, den eigenen Blick für gute und schlechte Beiträge zu schärfen. 
 * **Wann?** Freitags um 9 im DBL.
+
 ## Agenda ##
 | Date | Moderator | Paper |
 | ------------- | ------------- | ------------------------------ |
-| 10/26/18 | Stefan | [Larsson et al.: Outliers and Replication in Software Engineering](http://www.torkar.se/pdfs/apsec2014.pdf) |
-| 11/02/18 | Johannes | [Siegmund et al.: Views on Internal and External Validity in Empirical Software Engineering, ICSE'15.](https://dl.acm.org/citation.cfm?id=2818759) |
-| 11/09/18 | Max | [Xue Han and Tingting Yu. An Empirical Study on Performance Bugs for Highly Configurable Software Systems. Proc. of ESEM: Article 23 (2016).](https://dl.acm.org/citation.cfm?id=2962602) |
-| 11/23/18 | Nicolai | [Klaas-Jan Stol, Paul Ralph and Brian Fitzgerald. Grounded Theory in Software Engineering Research: A Critical Review and Guidelines. Proc. of ICSE: 120-131 (2016).](https://dl.acm.org/citation.cfm?id=2884833) |
-| 811/30/18 | André | [Weimer et al.: Automatically finding patches using genetic programming](https://www.cs.cmu.edu/~clegoues/docs/legoues-icse09.pdf) |
-| 12/07/18 | Stefan | [Steinmann: The Paradoxical Success of Aspect-Oriented Programming](https://dl.acm.org/citation.cfm?id=1167514) |
-| 12/14/18 | Johannes | [Mark Harman. 2007. The Current State and Future of Search Based Software Engineering. In 2007 Future of Software Engineering (FOSE '07). IEEE Computer Society, Washington, DC, USA, 342-357.](https://dl.acm.org/citation.cfm?id=1254729) |
-| 01/11/18 | Max | [Barry Boehm: A View of 20th and 21st Century Software Engineering, ICSE'06](http://sunset.usc.edu/events/2006/CSSE_Convocation/publications/BoehmViewof20thand21stCenturySE.pdf) |
-| 01/25/18 | André | * [Katz and Peled: Synthesizing, Correcting and Improving Code, Using Model Checking-Based Genetic Programming](https://dl.acm.org/citation.cfm?id=3124470) |
-| 02/01/18 | Nicolai | - |
-| 02/09/18 | Stefan | - |
+| 2018-10-26 | Stefan | [Larsson et al.: Outliers and Replication in Software Engineering](http://www.torkar.se/pdfs/apsec2014.pdf) |
+| 2018-11-02 | Johannes | [Siegmund et al.: Views on Internal and External Validity in Empirical Software Engineering, ICSE'15.](https://dl.acm.org/citation.cfm?id=2818759) |
+| 2018-11-09 | Max | [Xue Han and Tingting Yu. An Empirical Study on Performance Bugs for Highly Configurable Software Systems. Proc. of ESEM: Article 23 (2016).](https://dl.acm.org/citation.cfm?id=2962602) |
+| 2018-11-23 | Nicolai | [Klaas-Jan Stol, Paul Ralph and Brian Fitzgerald. Grounded Theory in Software Engineering Research: A Critical Review and Guidelines. Proc. of ICSE: 120-131 (2016).](https://dl.acm.org/citation.cfm?id=2884833) |
+| 2018-11-30 | André | [Weimer et al.: Automatically finding patches using genetic programming](https://www.cs.cmu.edu/~clegoues/docs/legoues-icse09.pdf) |
+| 2018-12-07 | Stefan | [Steinmann: The Paradoxical Success of Aspect-Oriented Programming](https://dl.acm.org/citation.cfm?id=1167514) |
+| 2018-12-14 | Johannes | [Mark Harman. 2007. The Current State and Future of Search Based Software Engineering. In 2007 Future of Software Engineering (FOSE '07). IEEE Computer Society, Washington, DC, USA, 342-357.](https://dl.acm.org/citation.cfm?id=1254729) |
+| 2019-01-11 | Max | [Barry Boehm: A View of 20th and 21st Century Software Engineering, ICSE'06](http://sunset.usc.edu/events/2006/CSSE_Convocation/publications/BoehmViewof20thand21stCenturySE.pdf) |
+| 2019-01-25 | André | * [Katz and Peled: Synthesizing, Correcting and Improving Code, Using Model Checking-Based Genetic Programming](https://dl.acm.org/citation.cfm?id=3124470) |
+| 2019-02-01 | Nicolai | - |
+| 2019-02-09 | Stefan | - |
 
 ## Vorschläge ##
 Find below a list of articles that might be interesting talking about. Feel free to add suggestions or missing links to PDFs.
