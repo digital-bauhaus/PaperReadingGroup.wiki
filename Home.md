@@ -14,9 +14,9 @@ Jede Woche wird ein anderes Paper gelesen, vorgestellt und sich darüber ausgeta
 | 12/07/18 | Stefan | [Steinmann: The Paradoxical Success of Aspect-Oriented Programming](https://dl.acm.org/citation.cfm?id=1167514) |
 | 12/14/18 | Johannes | [Mark Harman. 2007. The Current State and Future of Search Based Software Engineering. In 2007 Future of Software Engineering (FOSE '07). IEEE Computer Society, Washington, DC, USA, 342-357.](https://dl.acm.org/citation.cfm?id=1254729) |
 | 01/11/18 | Max | [Barry Boehm: A View of 20th and 21st Century Software Engineering, ICSE'06](http://sunset.usc.edu/events/2006/CSSE_Convocation/publications/BoehmViewof20thand21stCenturySE.pdf) |
-| 01/18/18 | André | - |
-| 01/25/18 | Nicolai | - |
-| 02/01/18 | Stefan | - |
+| 01/25/18 | André | * [Katz and Peled: Synthesizing, Correcting and Improving Code, Using Model Checking-Based Genetic Programming](https://dl.acm.org/citation.cfm?id=3124470) |
+| 02/01/18 | Nicolai | - |
+| 02/09/18 | Stefan | - |
 
 ## Vorschläge ##
 Find below a list of articles that might be interesting talking about. Feel free to add suggestions or missing links to PDFs.
@@ -26,9 +26,8 @@ Find below a list of articles that might be interesting talking about. Feel free
 * Prehofer: Feature-Oriented Programming: A Fresh Look at Objects [[Paper]](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.50.971)
 * Voelter: Embedded Software Development with Projectional Language Workbechnes [[Paper]](https://www.voelter.de/data/pub/Voelter-Models2010-EmbeddedSystemsDevelopmentWithProjectionalLanguageWorkbenches.pdf)
 * Hanenberg: An Experiment about Static and Dynamic Type Systems: Doubts about the Positive Impact of Static Type Systems on Development Time [[Paper]](https://dl.acm.org/citation.cfm?id=1869462)
-* Harman: The Current State and Future of Search Based Software Engineering [[Paper]](https://dl.acm.org/citation.cfm?id=1254729)
 * Zeller et al.: Failure is a Four-Letter Word: a Parody in Empirical Research [[Paper]](https://dl.acm.org/citation.cfm?id=2020395)
 * Parnas: On the Criteria to be Used in Decomposing Systems into Modules [[Paper]](https://dl.acm.org/citation.cfm?id=361623)
 * Röhm et al.: How do Professional Developers Comprehend Software? [[Paper]](https://dl.acm.org/citation.cfm?id=2337254)
-* Synthesizing, Correcting and Improving Code, Using Model Checking-Based Genetic Programming [[Paper]](https://dl.acm.org/citation.cfm?id=3124470)
+
 * Domingos: A few useful things to know about machine learning [[Paper]](https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf)
