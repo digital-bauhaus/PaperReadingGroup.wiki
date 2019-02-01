@@ -16,7 +16,7 @@ Jede Woche wird ein anderes Paper gelesen, vorgestellt und sich darüber ausgeta
 | 2018-12-14 | Johannes | [Mark Harman. 2007. The Current State and Future of Search Based Software Engineering. In 2007 Future of Software Engineering (FOSE '07). IEEE Computer Society, Washington, DC, USA, 342-357.](https://dl.acm.org/citation.cfm?id=1254729) |
 | 2019-01-11 | Max | [Barry Boehm: A View of 20th and 21st Century Software Engineering, ICSE'06](http://sunset.usc.edu/events/2006/CSSE_Convocation/publications/BoehmViewof20thand21stCenturySE.pdf) |
 | 2019-01-25 | André | * [Katz and Peled: Synthesizing, Correcting and Improving Code, Using Model Checking-Based Genetic Programming](https://dl.acm.org/citation.cfm?id=3124470) |
-| 2019-02-01 | Nicolai | - |
+| 2019-02-01 | Nicolai | Röhm et al.: How do Professional Developers Comprehend Software? [[Paper]](https://dl.acm.org/citation.cfm?id=2337254) |
 | 2019-02-09 | Stefan | - |
 
 ## Vorschläge ##
@@ -29,6 +29,5 @@ Find below a list of articles that might be interesting talking about. Feel free
 * Hanenberg: An Experiment about Static and Dynamic Type Systems: Doubts about the Positive Impact of Static Type Systems on Development Time [[Paper]](https://dl.acm.org/citation.cfm?id=1869462)
 * Zeller et al.: Failure is a Four-Letter Word: a Parody in Empirical Research [[Paper]](https://dl.acm.org/citation.cfm?id=2020395)
 * Parnas: On the Criteria to be Used in Decomposing Systems into Modules [[Paper]](https://dl.acm.org/citation.cfm?id=361623)
-* Röhm et al.: How do Professional Developers Comprehend Software? [[Paper]](https://dl.acm.org/citation.cfm?id=2337254)
 
 * Domingos: A few useful things to know about machine learning [[Paper]](https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf)
