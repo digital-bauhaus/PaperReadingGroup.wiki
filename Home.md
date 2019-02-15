@@ -19,7 +19,10 @@ Jede Woche wird ein anderes Paper gelesen, vorgestellt und sich darüber ausgeta
 | 2019-02-01 | Nicolai | Röhm et al.: How do Professional Developers Comprehend Software? [[Paper]](https://dl.acm.org/citation.cfm?id=2337254) |
 | 2019-02-08 | Stefan | Hanenberg: An Experiment about Static and Dynamic Type Systems: Doubts about the Positive Impact of Static Type Systems on Development Time [[Paper]](https://dl.acm.org/citation.cfm?id=1869462) |
 | 2019-02-15 | Johannes | Domingos: A few useful things to know about machine learning [[Paper]](https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf) |
-
+| 2019-02-15 | Max | - |
+| 2019-02-22 | André | - |
+| 2019-03-01 | Nicolai | - |
+| 2019-03-08 | Stefan | - |
 
 
 
