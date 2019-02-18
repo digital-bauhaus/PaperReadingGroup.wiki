@@ -19,7 +19,7 @@ Jede Woche wird ein anderes Paper gelesen, vorgestellt und sich darüber ausgeta
 | 2019-02-01 | Nicolai | Röhm et al.: How do Professional Developers Comprehend Software? [[Paper]](https://dl.acm.org/citation.cfm?id=2337254) |
 | 2019-02-08 | Stefan | Hanenberg: An Experiment about Static and Dynamic Type Systems: Doubts about the Positive Impact of Static Type Systems on Development Time [[Paper]](https://dl.acm.org/citation.cfm?id=1869462) |
 | 2019-02-15 | Johannes | Domingos: A few useful things to know about machine learning [[Paper]](https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf) |
-| 2019-02-15 | Max | - |
+| 2019-02-15 | Max |  Guoliang Jin, Linhai Song, Xiaoming Shi, Joel Scherpelz, and Shan Lu. Understanding and Detecting Real-world Performance Bugs. Proc. of PLDI: 77-88 (2012). |
 | 2019-02-22 | André | - |
 | 2019-03-01 | Nicolai | - |
 | 2019-03-08 | Stefan | - |
@@ -30,7 +30,6 @@ Jede Woche wird ein anderes Paper gelesen, vorgestellt und sich darüber ausgeta
 Find below a list of articles that might be interesting talking about. Feel free to add suggestions or missing links to PDFs.
 
 * Shu Wang, Chi Li, Henry Hoffmann, Shan Lu, William Sentosa, and Achmad Imam Kistijantoro. Understanding and Auto-Adjusting Performance-Sensitive Configurations. Proc. of ASPLOS: 154-168 (2018). [[Paper]](https://dl.acm.org/citation.cfm?id=3173206)
-* Guoliang Jin, Linhai Song, Xiaoming Shi, Joel Scherpelz, and Shan Lu. Understanding and Detecting Real-world Performance Bugs. Proc. of PLDI: 77-88 (2012). [[Paper]](https://dl.acm.org/citation.cfm?id=2254075)
 * Prehofer: Feature-Oriented Programming: A Fresh Look at Objects [[Paper]](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.50.971)
 * Voelter: Embedded Software Development with Projectional Language Workbechnes [[Paper]](https://www.voelter.de/data/pub/Voelter-Models2010-EmbeddedSystemsDevelopmentWithProjectionalLanguageWorkbenches.pdf)
 * Zeller et al.: Failure is a Four-Letter Word: a Parody in Empirical Research [[Paper]](https://dl.acm.org/citation.cfm?id=2020395)
