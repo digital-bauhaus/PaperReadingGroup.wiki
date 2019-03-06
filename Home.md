@@ -33,3 +33,7 @@ Find below a list of articles that might be interesting talking about. Feel free
 * Prehofer: Feature-Oriented Programming: A Fresh Look at Objects [[Paper]](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.50.971)
 * Zeller et al.: Failure is a Four-Letter Word: a Parody in Empirical Research [[Paper]](https://dl.acm.org/citation.cfm?id=2020395)
 * Parnas: On the Criteria to be Used in Decomposing Systems into Modules [[Paper]](https://dl.acm.org/citation.cfm?id=361623)
+
+Related:
+
+* Mytcowicz et al.: [[Producing wrong data without doing anything obviously wrong!]](http://delivery.acm.org/10.1145/1510000/1508275/p265-mytkowicz.pdf?ip=141.54.147.116&id=1508275&acc=ACTIVE%20SERVICE&key=2BA2C432AB83DA15%2E6FCCE83FEFD1588C%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&__acm__=1551881254_6ffbd0793d1df022eb0706ffd14d475f)
