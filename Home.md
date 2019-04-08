@@ -21,7 +21,7 @@ Jede Woche wird ein anderes Paper gelesen, vorgestellt und sich darüber ausgeta
 | 2019-02-15 | Johannes | Domingos: A few useful things to know about machine learning [[Paper]](https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf) |
 | 2019-02-15 | Max |  Guoliang Jin, Linhai Song, Xiaoming Shi, Joel Scherpelz, and Shan Lu. Understanding and Detecting Real-world Performance Bugs. Proc. of PLDI: 77-88 (2012). |
 | 2019-02-22 | André | Voelter: Embedded Software Development with Projectional Language Workbechnes [[Paper]](https://www.voelter.de/data/pub/Voelter-Models2010-EmbeddedSystemsDevelopmentWithProjectionalLanguageWorkbenches.pdf) |
-| 2019-03-01 | Nicolai | - |
+| 2019-04-12 | Nicolai | Parnas: On the Criteria to be Used in Decomposing Systems into Modules [[Paper]](https://dl.acm.org/citation.cfm?id=361623) |
 | 2019-03-08 | Stefan | - |
 
 
@@ -32,7 +32,7 @@ Find below a list of articles that might be interesting talking about. Feel free
 * Shu Wang, Chi Li, Henry Hoffmann, Shan Lu, William Sentosa, and Achmad Imam Kistijantoro. Understanding and Auto-Adjusting Performance-Sensitive Configurations. Proc. of ASPLOS: 154-168 (2018). [[Paper]](https://dl.acm.org/citation.cfm?id=3173206)
 * Prehofer: Feature-Oriented Programming: A Fresh Look at Objects [[Paper]](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.50.971)
 * Zeller et al.: Failure is a Four-Letter Word: a Parody in Empirical Research [[Paper]](https://dl.acm.org/citation.cfm?id=2020395)
-* Parnas: On the Criteria to be Used in Decomposing Systems into Modules [[Paper]](https://dl.acm.org/citation.cfm?id=361623)
+* Stol & Fitzgerald: The ABC of Software Engineering Research [[Paper]](https://dl.acm.org/citation.cfm?doid=3276753.3241743)
 
 Related:
 
