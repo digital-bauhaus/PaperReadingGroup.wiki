@@ -22,9 +22,9 @@ Jede Woche wird ein anderes Paper gelesen, vorgestellt und sich darüber ausgeta
 | 2019-02-15 | Max |  Guoliang Jin, Linhai Song, Xiaoming Shi, Joel Scherpelz, and Shan Lu. Understanding and Detecting Real-world Performance Bugs. Proc. of PLDI: 77-88 (2012). |
 | 2019-02-22 | André | Voelter: Embedded Software Development with Projectional Language Workbechnes [[Paper]](https://www.voelter.de/data/pub/Voelter-Models2010-EmbeddedSystemsDevelopmentWithProjectionalLanguageWorkbenches.pdf) |
 | 2019-04-12 | Nicolai | Parnas: On the Criteria to be Used in Decomposing Systems into Modules [[Paper]](https://dl.acm.org/citation.cfm?id=361623) |
-| 2019-04-26 | Stefan | Zeller et al.: Failure is a Four-Letter Word: a Parody in Empirical Research [[Paper]](https://dl.acm.org/citation.cfm?id=2020395) |
+| 2019-05-03 | Stefan | Zeller et al.: Failure is a Four-Letter Word: a Parody in Empirical Research [[Paper]](https://dl.acm.org/citation.cfm?id=2020395) |
 || Johannes | Shu Wang, Chi Li, Henry Hoffmann, Shan Lu, William Sentosa, and Achmad Imam Kistijantoro. Understanding and Auto-Adjusting Performance-Sensitive Configurations. Proc. of ASPLOS: 154-168 (2018). [[Paper]](https://dl.acm.org/citation.cfm?id=3173206) |
-| 2019-05-03 | Max | Mytcowicz et al.: [[Producing wrong data without doing anything obviously wrong!]](http://delivery.acm.org/10.1145/1510000/1508275/p265-mytkowicz.pdf?ip=141.54.147.116&id=1508275&acc=ACTIVE%20SERVICE&key=2BA2C432AB83DA15%2E6FCCE83FEFD1588C%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&__acm__=1551881254_6ffbd0793d1df022eb0706ffd14d475f) |
+| 2019-05-17 | Max | Mytcowicz et al.: [[Producing wrong data without doing anything obviously wrong!]](http://delivery.acm.org/10.1145/1510000/1508275/p265-mytkowicz.pdf?ip=141.54.147.116&id=1508275&acc=ACTIVE%20SERVICE&key=2BA2C432AB83DA15%2E6FCCE83FEFD1588C%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&__acm__=1551881254_6ffbd0793d1df022eb0706ffd14d475f) |
 | 2019-05-03 | André | -- |
 
 
