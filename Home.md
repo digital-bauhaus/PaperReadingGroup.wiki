@@ -45,7 +45,3 @@ Bihuan Chen, Yang Liu, and Wei Le. 2016. Generating performance distributions vi
 * Prehofer: Feature-Oriented Programming: A Fresh Look at Objects [[Paper]](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.50.971)
 
 * Stol & Fitzgerald: The ABC of Software Engineering Research [[Paper]](https://dl.acm.org/citation.cfm?doid=3276753.3241743)
-
-Related:
-
-* 
